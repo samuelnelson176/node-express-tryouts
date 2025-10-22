@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "2.3-npm",
+  "version": "1.0.0",
+  "description": "Testing out Express",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nelson",
+  "license": "ISC",
+  "dependencies": {
+    "name": "^0.0.2",
+    "silly": "^0.2.0"
+  }
+}
